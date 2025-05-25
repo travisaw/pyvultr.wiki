@@ -2,11 +2,15 @@ Welcome to the pyvultr wiki!
 
 # Overview
 Use pyvultr to interact with various cloud infrastructure APIs. Designed to focus on commonly used services and simplify the common workflows. Currently works with Vultr and Cloudflare.
+
 **Vultr Services**
+
 - Manage Compute Instances
 - Manage Firewalls
 - Manage Snapshots
+
 **Cloudflare**
+
 - Manage DNS records
 
 # Ideas
