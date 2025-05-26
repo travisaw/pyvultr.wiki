@@ -15,3 +15,4 @@ Use pyvultr to interact with various cloud infrastructure APIs. Designed to focu
 
 # Ideas
 - Preprocessor for table (tabulate) output. Enforces character maxes and turns last few characters to ... or some other notation indicating truncation of additional content.
+- Hidden menu options to show application state. IE: Hit 99 at any time to show id values of all objects.
