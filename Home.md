@@ -18,3 +18,4 @@ Use pyvultr to interact with various cloud infrastructure APIs. Designed to focu
 - Hidden menu options to show application state. IE: Hit 99 at any time to show id values of all objects. 98 to show details od last API call.
 - Ability to pass list fields in print_input_menu - display_key as list of keys to display
 - Ability to ping (even tracert?) instance.
+- Delete DNS record when instance deleted.
